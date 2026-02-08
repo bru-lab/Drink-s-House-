@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "title": "Coffee",
+        "cover": "https://images.pexels.com/photos/1694874/pexels-photo-1694874.jpeg",
+        "description": "I drink Coffee"
+    },
+    {
+        "id": 2,
+        "title": "Tea",
+        "cover": "https://media.istockphoto.com/id/108722491/pt/foto/ch%C3%A1-verde.jpg?b=1&s=612x612&w=0&k=20&c=RRCVa1QRk74l-eQDi2pOKhCjz4n3mBqkDYpXQUNBBaM=",
+        "description": "I drink Tea"
+    },
+    {
+        "id": 3,
+        "title": "Juice",
+        "cover": "https://images.pexels.com/photos/6416553/pexels-photo-6416553.jpeg",
+        "description": "I drink Juice"
+    },
+    {
+        "id": 4,
+        "title": "Milkshake",
+        "cover": "https://images.pexels.com/photos/17558645/pexels-photo-17558645.jpeg",
+        "description": "I prefer Milkshake"
+    }
+]
